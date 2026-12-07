@@ -14,5 +14,5 @@
 
 <img width="1561" height="528" alt="изображение" src="https://github.com/user-attachments/assets/6a15dd5b-5b0d-4e7b-9ba8-ec66b4839baa" />
 
-• Было: `cost=23.3e+6, actual time=4750..4750` (4.75 секунды)`, Inner hash join (no condition)` на 642 000 строк и полное сканирование `Table scan on p`.
+• Было: `cost=23.3e+6, actual time=4750..4750` (4.75 секунды)`, Inner hash join (no condition)` на 642 000 строк и полное сканирование `Table scan on p`. \n
 • Стало: `cost=1618, actual time=5.32..5.38` (5.38 миллисекунды), точечный поиск `Index range scan on p using idx_payment_date` на 634 строки и быстрые соединения по первичным ключам `PRIMARY`.
