@@ -10,6 +10,6 @@
 <img width="1565" height="883" alt="изображение" src="https://github.com/user-attachments/assets/97b890f2-b3c8-425c-94e9-7a7d865d752a" />
 
 
-Замер оптимизированного запроса (после оптимизации):
+Замер результирующего запроса (после оптимизации):
 
 <img width="1561" height="528" alt="изображение" src="https://github.com/user-attachments/assets/6a15dd5b-5b0d-4e7b-9ba8-ec66b4839baa" />
