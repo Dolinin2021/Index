@@ -1,1 +1,10 @@
-# Index
+# Практическое задание с самопроверкой "Индексы"
+## Задание 1
+Получение процентного отношения общего размера всех индексов к общему размеру всех таблиц в учебной базе данных (**sakila**), используя системную таблицу *information_schema.TABLES*:
+
+<img width="672" height="286" alt="изображение" src="https://github.com/user-attachments/assets/8f0cab04-cdef-49a8-970b-60958c00c758" />
+
+## Задание 2
+Оптимизированный запрос:
+
+<img width="1561" height="528" alt="изображение" src="https://github.com/user-attachments/assets/6a15dd5b-5b0d-4e7b-9ba8-ec66b4839baa" />
